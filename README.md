@@ -29,8 +29,8 @@
 <a id="indice"></a>
 
 # 📑 Índice
-*   [📂 Unidad 1](./caratula/unidad-1/) - Lenguajes de programación
-*   [📂 Unidad 2](./Unidad-2/) - Estructuras Condicionales y Repetitivas (En desarrollo)
+*   [📂 Unidad 1](https://github.com/roblezsdier02-alt/portafolio-teoria-programacion/tree/main/caratula/uni) - Lenguajes de programación
+*   [📂 Unidad 2]([./Unidad-2/](https://github.com/roblezsdier02-alt/portafolio-teoria-programacion/tree/main/Unidad-2)) - Estructuras Condicionales y Repetitivas (En desarrollo)
 
 - [Unidad 3](#unidad-3)
   - [1. Modularidad](#1-modularidad)
