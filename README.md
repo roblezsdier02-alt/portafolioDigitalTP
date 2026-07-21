@@ -29,6 +29,8 @@
 <a id="indice"></a>
 
 # 📑 Índice
+*   [📂 Unidad 1](./caratula/unidad-1/) - Lenguajes de programación
+*   [📂 Unidad 2](./Unidad-2/) - Estructuras Condicionales y Repetitivas (En desarrollo)
 
 - [Unidad 3](#unidad-3)
   - [1. Modularidad](#1-modularidad)
